@@ -40,6 +40,7 @@ claude mcp add backant -- npx -y backant-cli mcp
 | [`backant-auth-sdk`](https://github.com/backant-app/backant-auth-sdk) | TypeScript client for Application Auth, OAuth, TOTP MFA, Organizations & Cloudflare R2 Storage | [`@backant-app/auth-sdk`](https://www.npmjs.com/package/@backant-app/auth-sdk) |
 | [`live-sdk`](https://github.com/backant-app/live-sdk) | Type-safe Server-Sent Events (SSE) Live Query SDK & React hooks | [`@backant-app/live-sdk`](https://www.npmjs.com/package/@backant-app/live-sdk) |
 | [`backant-desktop`](https://github.com/backant-app/backant-desktop) | Native macOS SwiftUI menu bar & control center powered by `backant-cli` | [GitHub Releases](https://github.com/backant-app/backant-desktop/releases) |
+| [`backant-examples`](https://github.com/backant-app/backant-examples) | CI-validated Contract v2 reference backends (`saas-tasks`, `ai-doc-pipeline`) | GitHub Actions CI |
 
 ## Machine-Readable AI Knowledge Layer
 
